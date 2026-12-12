@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Ink — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="backdrop" aria-hidden="true">
+    <div class="glow glow-ember"></div>
+    <div class="glow glow-ink"></div>
+    <div class="shelf shelf-left"></div>
+    <div class="shelf shelf-right"></div>
+    <div id="embers"></div>
+  </div>
+
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">✦</span> EMBER <span class="brand-amp">&amp;</span> INK</div>
+    <div class="top-stats">
+      <span class="stat" id="stat-hp" title="Health">♥ 72/72</span>
+      <span class="stat" id="stat-gold" title="Gold">◈ 60</span>
+      <span class="stat" id="stat-floor" title="Rooms cleared">⌂ Room 0/8</span>
+      <button class="stat stat-btn" id="btn-deck" title="View your deck">🂠 Deck <b id="deck-count">10</b></button>
+      <span class="stat" id="stat-seed" title="Run seed — share it in the URL as ?seed=">Seed 1</span>
+      <button class="stat stat-btn" id="btn-sound" title="Toggle sound">♪ On</button>
+    </div>
+    <div id="relic-row" title="Relics"></div>
+  </header>
+
+  <main id="screen"></main>
+
+  <div id="overlay" class="hidden"></div>
+  <div id="floaters" aria-hidden="true"></div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
